@@ -21,4 +21,9 @@ This task involves creating a PHP script to generate a CSV file containing user 
  This task involves creating a php script to add data into a sql database.
 
 ## Task 4 : Node js server  implementation
-this task involves building  an API endpoint that queries the databas
+this task involves building  an API endpoint that queries the database
+
+## Task 5 : complete the week1
+makes sure all the task was submitted and do some leetcode problem
+ 
+ 
